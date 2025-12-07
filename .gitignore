@@ -1,0 +1,23 @@
+# Build directories
+/build/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+
+# Visual Studio / CLion
+/.idea/
+/.vscode/
+/out/
+/Debug/
+/Release/
+*.vcxproj*
+*.sln
+*.user
+*.log
+
+# Binaries
+*.exe
+*.obj
+*.pdb
+*.ilk
